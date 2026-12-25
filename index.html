@@ -631,13 +631,13 @@ footer::after{content:"";position:absolute;right:-60px;top:40px;width:420px;heig
 .thumb .art.txt small{font-size:12px;font-weight:700;color:var(--muted);letter-spacing:.02em}
 .thumb .art.txt b{font-family:var(--f-en);font-weight:800;font-size:clamp(24px,2.6vw,34px);letter-spacing:-.03em;line-height:1}
 .thumb .art.txt i{display:block;width:28px;height:3px;border-radius:2px;background:var(--grad)}
-.mock{aspect-ratio:16/10}
+.mock{aspect-ratio:16/10;background:#f5f6f8;box-shadow:inset 0 0 0 1px var(--line),30px 30px 0 var(--gray)}
 .mock .ph{inset:4%;width:92%;height:92%;object-fit:contain}
 .clients div img{max-width:80%;max-height:60%;object-fit:contain}
 .hero .desc,.lead,.sub-top .small,.sol-panel h2,.chk li,.wcard p,.wcard strong,.tl span,.scard p,.bcard p,.work h3,.f-cta h2,.two .body{word-break:keep-all}
 .wcard.cert img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;object-position:top;background:#fff;border:1px solid var(--line);margin-bottom:6px}
 .view-visual.fit .art{animation:none;background:#f6f7fb}
-.view-visual.fit .ph{object-fit:contain}
+.view-visual.fit .ph{object-fit:contain;inset:5%;width:90%;height:90%}
 .arch{margin-top:72px}
 .arch h3{font-size:clamp(20px,2.2vw,28px);font-weight:900;letter-spacing:-.02em;word-break:keep-all}
 .arch p{font-size:13.5px;color:#555;margin-top:10px;max-width:60ch;word-break:keep-all}
@@ -679,15 +679,15 @@ footer::after{content:"";position:absolute;right:-60px;top:40px;width:420px;heig
 .acard strong{font-size:18px;font-weight:800;margin-top:4px}
 .acard p{font-size:13px;color:#555;margin-top:12px;word-break:keep-all;flex:1}
 .acard em{font-style:normal;font-family:var(--f-en);font-size:12px;font-weight:700;margin-top:20px;padding-top:14px;border-top:1px solid var(--line)}
-.lcard{background:var(--dark-2);display:flex;flex-direction:column;transition:transform .35s var(--ease)}
+.lcard{background:#fff;color:var(--fg);display:flex;flex-direction:column;transition:transform .35s var(--ease)}
 .lcard:hover{transform:translateY(-6px)}
-.lcard .shot{aspect-ratio:16/10;background:#0c0c0c;display:grid;place-items:center;overflow:hidden}
-.lcard .shot img{max-width:88%;max-height:84%;object-fit:contain}
+.lcard .shot{display:block;aspect-ratio:16/10;background:#f5f6f8;overflow:hidden;border-bottom:1px solid var(--line)}
+.lcard .shot img{display:block;width:100%;height:100%;object-fit:cover}
 .lcard .tx{padding:22px 22px 24px;display:flex;flex-direction:column;flex:1}
-.lcard .ver{font-family:var(--f-en);font-size:11px;font-weight:800;letter-spacing:.08em;color:var(--accent-2)}
+.lcard .ver{font-family:var(--f-en);font-size:11px;font-weight:800;letter-spacing:.08em;color:var(--accent)}
 .lcard h3{font-family:var(--f-en);font-size:20px;font-weight:800;margin-top:6px}
-.lcard .tag{font-size:13px;color:#cfcfcf;margin-top:2px}
-.lcard ul{list-style:none;margin:16px 0 0;padding:14px 0 0;border-top:1px solid rgba(255,255,255,.12);font-size:12.5px;color:#a9a9a9;display:grid;gap:6px;word-break:keep-all}
+.lcard .tag{font-size:13px;color:#555;margin-top:2px}
+.lcard ul{list-style:none;margin:16px 0 0;padding:14px 0 0;border-top:1px solid var(--line);font-size:12.5px;color:#555;display:grid;gap:6px;word-break:keep-all}
 .h-arch{margin-top:14px;background:#fff;color:var(--fg);padding:32px;display:grid;grid-template-columns:minmax(0,280px) minmax(0,1fr);gap:36px;align-items:center}
 .h-arch h3{font-size:20px;font-weight:900;line-height:1.4;word-break:keep-all;margin-top:10px}
 .h-arch p{font-size:13px;color:#555;margin-top:12px;word-break:keep-all}
@@ -818,10 +818,10 @@ footer::after{content:"";position:absolute;right:-60px;top:40px;width:420px;heig
         <a href="#solution" class="h-link">SOLUTION <i data-lucide="arrow-right"></i></a>
       </div>
       <div class="h-line">
-        <a href="#solution" class="lcard" data-rv><span class="shot"><img src="img/bc-sr.webp" alt="BigCast-SR 녹화 화면" loading="lazy"></span><span class="tx"><span class="ver">VER 3.0</span><h3>BigCast-SR</h3><span class="tag">AI 스마트 녹화</span><ul><li>PC 화면 + 카메라 3대 동시 녹화</li><li>온디바이스 AI 실시간 자막</li><li>SC · BDF 원격 녹화 · 업로드</li></ul></span></a>
-        <a href="#solution" class="lcard" data-rv><span class="shot"><img src="img/bc-sc.webp" alt="BigCast-SC VOD 플레이어" loading="lazy"></span><span class="tx"><span class="ver">VER 2.0</span><h3>BigCast-SC</h3><span class="tag">강의 영상 플랫폼</span><ul><li>원격 녹화 콘솔 · 예약 녹화</li><li>저지연 생방송 · 실시간 채팅</li><li>AI 자막 · 요약 · 목차 VOD</li></ul></span></a>
-        <a href="#solution" class="lcard" data-rv><span class="shot"><img src="img/bc-bdf.webp" alt="BigCast-BDF 영상 플레이어" loading="lazy"></span><span class="tx"><span class="ver">VER 3.0</span><h3>BigCast-BDF</h3><span class="tag">AI 디브리핑</span><ul><li>4채널 녹화 · 체크리스트 평가</li><li>STT 대화록 · AI 리포트 초안</li><li>자기평가 · 장면 토론 · 성찰일지</li></ul></span></a>
-        <a href="#solution" class="lcard" data-rv><span class="shot"><img src="img/bc-ctl.webp" alt="BigCast-CTL 전원 제어 화면" loading="lazy"></span><span class="tx"><span class="ver">VER 1.0</span><h3>BigCast-CTL</h3><span class="tag">원격 전원 제어</span><ul><li>강의실 전원 상태 한눈에</li><li>일괄 제어 · 요일별 자동 차단</li><li>제어 이력 · 학내망 직접 제어</li></ul></span></a>
+        <a href="#solution" class="lcard" data-rv><span class="shot"><img src="img/line-sr.webp" alt="BigCast-SR 녹화 화면" loading="lazy"></span><span class="tx"><span class="ver">VER 3.0</span><h3>BigCast-SR</h3><span class="tag">AI 스마트 녹화</span><ul><li>PC 화면 + 카메라 3대 동시 녹화</li><li>온디바이스 AI 실시간 자막</li><li>SC · BDF 원격 녹화 · 업로드</li></ul></span></a>
+        <a href="#solution" class="lcard" data-rv><span class="shot"><img src="img/line-sc.webp" alt="BigCast-SC VOD 플레이어" loading="lazy"></span><span class="tx"><span class="ver">VER 2.0</span><h3>BigCast-SC</h3><span class="tag">강의 영상 플랫폼</span><ul><li>원격 녹화 콘솔 · 예약 녹화</li><li>저지연 생방송 · 실시간 채팅</li><li>AI 자막 · 요약 · 목차 VOD</li></ul></span></a>
+        <a href="#solution" class="lcard" data-rv><span class="shot"><img src="img/line-bdf.webp" alt="BigCast-BDF 영상 플레이어" loading="lazy"></span><span class="tx"><span class="ver">VER 3.0</span><h3>BigCast-BDF</h3><span class="tag">AI 디브리핑</span><ul><li>4채널 녹화 · 체크리스트 평가</li><li>STT 대화록 · AI 리포트 초안</li><li>자기평가 · 장면 토론 · 성찰일지</li></ul></span></a>
+        <a href="#solution" class="lcard" data-rv><span class="shot"><img src="img/line-ctl.webp" alt="BigCast-CTL 전원 제어 화면" loading="lazy"></span><span class="tx"><span class="ver">VER 1.0</span><h3>BigCast-CTL</h3><span class="tag">원격 전원 제어</span><ul><li>강의실 전원 상태 한눈에</li><li>일괄 제어 · 요일별 자동 차단</li><li>제어 이력 · 학내망 직접 제어</li></ul></span></a>
       </div>
       <div class="h-arch" data-rv>
         <div>
@@ -1268,7 +1268,7 @@ footer::after{content:"";position:absolute;right:-60px;top:40px;width:420px;heig
     {t:'덕성여대 수업녹화 솔루션 및 콘텐츠관리시스템 구축',m:'대학 · 수업 녹화 · CMS · 2021',c:'univ hw sw',img:'img/logo-duksung.webp',kind:'logo',alt:'덕성여자대학교',k:'덕성여자대학교'},
     {t:'거꾸로교실 차세대 수업 관리 시스템 마찌 구축',m:'초·중등 · 플립러닝 · 2020~2021',c:'school sw',img:'img/pf-mazi.webp',kind:'shot',k:'플립러닝 mazi'},
     {t:'청와대 OnCast-SC 시스템 구축',m:'공공 · 영상 콘텐츠 관리 · 2017',c:'public sw',img:'img/logo-bluehouse.webp',kind:'logo',alt:'청와대',k:'CMS'},
-    {t:'BigCast-BDF 솔루션 개발',m:'의료·간호 교육 · 실습 디브리핑 · 2019',c:'univ sw',img:'img/bc-bdf.webp',kind:'shot',k:'시뮬레이션 실습 녹화'},
+    {t:'BigCast-BDF 솔루션 개발',m:'의료·간호 교육 · 실습 디브리핑 · 2019',c:'univ sw',img:'img/line-bdf.webp',kind:'shot',k:'시뮬레이션 실습 녹화'},
     {t:'평택대학교 수업녹화 솔루션 및 콘텐츠관리시스템 구축',m:'대학 · 수업 녹화 · CMS · 2020~2021',c:'univ hw sw',img:'img/logo-ptu.webp',kind:'logo',alt:'평택대학교'},
     {t:'이우학교 모둠 녹화 카메라 및 모둠 교실 수업 시스템 개발 · 구축',m:'초·중등 · 모둠 수업 · 2017',c:'school hw sw',img:'img/bc-sb.webp',kind:'shot',k:'녹화'},
     {t:'예금보험공사 OnCast-SC / OnCast-H4 유지보수',m:'공공 · 유지보수 · 2018',c:'public hw',img:'img/logo-kdic.webp',kind:'logo',alt:'예금보험공사',k:'녹화 CMS'},
@@ -1282,15 +1282,15 @@ footer::after{content:"";position:absolute;right:-60px;top:40px;width:420px;heig
     {t:'강의녹화시스템 납품 (OnCast-H2/H4 50대)',m:'장비 납품 · 2017',c:'hw',img:'img/oncast-h.webp',kind:'logo dev',alt:'OnCast-H 녹화 장비',k:'녹화 장비'}
   ];
   var stories=[
-    {cat:'Notice',t:'BigCast 2027 라인업을 소개합니다',d:'녹화 · 영상 · 실습 · 운영에 AI를 더한 네 가지 솔루션, SR 3.0 · SC 2.0 · BDF 3.0 · CTL 1.0을 선보입니다.',dt:'2026/12/22',th:'t-dark',img:'img/bc-lineup.webp'},
-    {cat:'Product',t:'BigCast-SR 3.0, AI 스마트 녹화',d:'PC 화면과 카메라 3대를 동시에 녹화하고, 강의실 PC에서 실시간 자막을 만듭니다.',dt:'2026/12/18',th:'t-dark',img:'img/bc-sr.webp'},
-    {cat:'Product',t:'BigCast-SC 2.0, 강의 영상 플랫폼',d:'원격 녹화 콘솔과 예약 녹화, 저지연 생방송, 학습자 중심 VOD를 한 시스템에서 제공합니다.',dt:'2026/12/15',th:'t-dark',img:'img/bc-sc.webp'},
-    {cat:'Product',t:'모든 강의에 AI 자막과 요약 · 목차',d:'생방송 실시간 자막에서 고품질 STT 자막까지 3단계로 이어지고, 강의 요약과 목차가 자동으로 붙습니다.',dt:'2026/12/11',th:'t-light',img:'img/bc-sc-ai.webp'},
-    {cat:'Product',t:'BigCast-BDF 3.0, AI 디브리핑',d:'미리보기 압축 영상과 AI 하이라이트, 화자 구분 대화록, 리포트 초안으로 디브리핑 부담을 줄였습니다.',dt:'2026/12/08',th:'t-dark',img:'img/bc-bdf.webp'},
-    {cat:'Product',t:'평가받는 학생에서, 스스로 돌아보는 학생으로',d:'자기평가 비교, 장면별 토론, 성찰일지 · 포트폴리오. BDF 3.0의 학습자 중심 디브리핑 기능입니다.',dt:'2026/12/04',th:'t-light',img:'img/bc-bdf-self.webp'},
-    {cat:'Product',t:'BigCast-CTL 1.0, 원격 전원 제어 출시',d:'강의실 전원 상태를 한 화면에서 보고, 일괄 제어와 요일별 자동 차단으로 관리합니다.',dt:'2026/12/01',th:'t-light',img:'img/bc-ctl.webp'},
-    {cat:'Notice',t:'영상과 음성은 학교 안에서만 처리합니다',d:'실시간 자막, 고품질 STT, 생성형 AI 요약을 학내 서버에서 실행해 기관 밖으로 내보내지 않습니다.',dt:'2026/11/27',th:'t-white',img:'img/bc-arch.webp',fit:1},
-    {cat:'Notice',t:'기존 장비 그대로, 단계적으로 도입하세요',d:'OnCast-H4 녹화 장비, BigCast-SR 녹화기, 기존 SC 페이지 · FTP 업로드 방식과 호환합니다.',dt:'2026/11/24',th:'t-light',img:'img/oncast-sc.webp'}
+    {cat:'Notice',t:'BigCast 2027 라인업을 소개합니다',d:'녹화 · 영상 · 실습 · 운영에 AI를 더한 네 가지 솔루션, SR 3.0 · SC 2.0 · BDF 3.0 · CTL 1.0을 선보입니다.',dt:'2026/12/22',th:'t-light',img:'img/bc-lineup.webp',tn:'img/st-lineup.webp'},
+    {cat:'Product',t:'BigCast-SR 3.0, AI 스마트 녹화',d:'PC 화면과 카메라 3대를 동시에 녹화하고, 강의실 PC에서 실시간 자막을 만듭니다.',dt:'2026/12/18',th:'t-light',img:'img/bc-sr.webp',tn:'img/line-sr.webp'},
+    {cat:'Product',t:'BigCast-SC 2.0, 강의 영상 플랫폼',d:'원격 녹화 콘솔과 예약 녹화, 저지연 생방송, 학습자 중심 VOD를 한 시스템에서 제공합니다.',dt:'2026/12/15',th:'t-light',img:'img/bc-sc.webp',tn:'img/line-sc.webp'},
+    {cat:'Product',t:'모든 강의에 AI 자막과 요약 · 목차',d:'생방송 실시간 자막에서 고품질 STT 자막까지 3단계로 이어지고, 강의 요약과 목차가 자동으로 붙습니다.',dt:'2026/12/11',th:'t-light',img:'img/bc-sc-ai.webp',tn:'img/st-ai.webp'},
+    {cat:'Product',t:'BigCast-BDF 3.0, AI 디브리핑',d:'미리보기 압축 영상과 AI 하이라이트, 화자 구분 대화록, 리포트 초안으로 디브리핑 부담을 줄였습니다.',dt:'2026/12/08',th:'t-light',img:'img/bc-bdf.webp',tn:'img/line-bdf.webp'},
+    {cat:'Product',t:'평가받는 학생에서, 스스로 돌아보는 학생으로',d:'자기평가 비교, 장면별 토론, 성찰일지 · 포트폴리오. BDF 3.0의 학습자 중심 디브리핑 기능입니다.',dt:'2026/12/04',th:'t-light',img:'img/bc-bdf-self.webp',tn:'img/st-bdf-self.webp'},
+    {cat:'Product',t:'BigCast-CTL 1.0, 원격 전원 제어 출시',d:'강의실 전원 상태를 한 화면에서 보고, 일괄 제어와 요일별 자동 차단으로 관리합니다.',dt:'2026/12/01',th:'t-light',img:'img/bc-ctl.webp',tn:'img/line-ctl.webp'},
+    {cat:'Notice',t:'영상과 음성은 학교 안에서만 처리합니다',d:'실시간 자막, 고품질 STT, 생성형 AI 요약을 학내 서버에서 실행해 기관 밖으로 내보내지 않습니다.',dt:'2026/11/27',th:'t-white',img:'img/bc-arch.webp',tn:'img/st-arch.webp'},
+    {cat:'Notice',t:'기존 장비 그대로, 단계적으로 도입하세요',d:'OnCast-H4 녹화 장비, BigCast-SR 녹화기, 기존 SC 페이지 · FTP 업로드 방식과 호환합니다.',dt:'2026/11/24',th:'t-light',img:'img/oncast-sc.webp',tn:'img/st-oncast.webp'}
   ];
   var ph=function(src,alt){return '<img class="ph" src="'+src+'" alt="'+(alt||'')+'" loading="lazy">'};
   function workHTML(w){
@@ -1309,10 +1309,10 @@ footer::after{content:"";position:absolute;right:-60px;top:40px;width:420px;heig
   $('#homeWorks').innerHTML=works.slice(0,3).map(workHTML).join('');
   $('#refWorks').innerHTML=works.map(workHTML).join('');
   $('#homeStory').innerHTML=stories.slice(0,3).map(function(s,i){
-    return '<a href="#story-'+(i+1)+'" class="scard" data-rv><div class="thumb '+s.th+'"><span class="art">'+ph(s.img,s.t)+'</span></div><h3>'+s.t+'</h3><p>'+s.d+'</p><time>'+s.dt+'</time></a>';
+    return '<a href="#story-'+(i+1)+'" class="scard" data-rv><div class="thumb '+s.th+'"><span class="art">'+ph(s.tn||s.img,s.t)+'</span></div><h3>'+s.t+'</h3><p>'+s.d+'</p><time>'+s.dt+'</time></a>';
   }).join('');
   $('#stCards').innerHTML=stories.map(function(s,i){
-    return '<a href="#story-'+(i+1)+'" class="bcard" data-rv data-cat="'+s.cat+'" data-k="'+s.t+' '+s.d+'"><span class="cat">'+s.cat+'</span><h3>'+s.t+'</h3><p>'+s.d+'</p><time>'+s.dt.replace(/^20/,'').replace(/\//g,'.')+'</time><span class="circ '+s.th+'">'+ph(s.img,'')+'</span></a>';
+    return '<a href="#story-'+(i+1)+'" class="bcard" data-rv data-cat="'+s.cat+'" data-k="'+s.t+' '+s.d+'"><span class="cat">'+s.cat+'</span><h3>'+s.t+'</h3><p>'+s.d+'</p><time>'+s.dt.replace(/^20/,'').replace(/\//g,'.')+'</time><span class="circ '+s.th+'">'+ph((s.tn||s.img),'')+'</span></a>';
   }).join('');
 
   var pics=function(a,b){return '<div class="pics"><div><img src="img/'+a+'" alt="" loading="lazy"></div><div><img src="img/'+b+'" alt="" loading="lazy"></div></div>'};
@@ -1411,7 +1411,7 @@ footer::after{content:"";position:absolute;right:-60px;top:40px;width:420px;heig
     var s=stories[i],b=bodies[i];
     $('#vCat').textContent=s.cat;$('#vTitle').textContent=s.t;$('#vDate').textContent=s.dt.replace(/\//g,'.');
     $('#vView').textContent=b.v.toLocaleString();
-    $('#vVisual').className='view-visual '+s.th+(s.fit?' fit':'');
+    $('#vVisual').className='view-visual t-light fit';
     $('#vVisual').innerHTML='<span class="art">'+ph(s.img,s.t)+'</span>';
     $('#vBody').innerHTML=b.b;
     $('#vTags').innerHTML=b.tags.map(function(t){return '<span>#'+t+'</span>'}).join('');
