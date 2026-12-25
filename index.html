@@ -626,9 +626,11 @@ footer::after{content:"";position:absolute;right:-60px;top:40px;width:420px;heig
 .thumb.logo .art{background:#fff;box-shadow:inset 0 0 0 1px var(--line)}
 .thumb.logo .ph{inset:50% auto auto 50%;transform:translate(-50%,-50%);width:auto;height:auto;max-width:62%;max-height:44%;object-fit:contain}
 .thumb.shot .ph,.bcard .circ .ph{object-position:top left}
-.thumb.dev .art{background:#000;box-shadow:none}
 .thumb.dev .ph{max-width:84%;max-height:62%}
-.thumb .art.txt{background:#121212;color:#fff;font-family:var(--f-en);font-weight:800;font-size:clamp(20px,2.4vw,30px);letter-spacing:-.02em}
+.thumb .art.txt{background:#fff;box-shadow:inset 0 0 0 1px var(--line);color:var(--fg);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center}
+.thumb .art.txt small{font-size:12px;font-weight:700;color:var(--muted);letter-spacing:.02em}
+.thumb .art.txt b{font-family:var(--f-en);font-weight:800;font-size:clamp(24px,2.6vw,34px);letter-spacing:-.03em;line-height:1}
+.thumb .art.txt i{display:block;width:28px;height:3px;border-radius:2px;background:var(--grad)}
 .mock{aspect-ratio:16/10}
 .mock .ph{inset:4%;width:92%;height:92%;object-fit:contain}
 .clients div img{max-width:80%;max-height:60%;object-fit:contain}
@@ -1272,10 +1274,10 @@ footer::after{content:"";position:absolute;right:-60px;top:40px;width:420px;heig
     {t:'예금보험공사 OnCast-SC / OnCast-H4 유지보수',m:'공공 · 유지보수 · 2018',c:'public hw',img:'img/logo-kdic.webp',kind:'logo',alt:'예금보험공사',k:'녹화 CMS'},
     {t:'미래교실네트워크 거꾸로교실 운영 및 유지보수',m:'단체 · 플립러닝 · 2017~2021',c:'public school sw',img:'img/pf-flipped.webp',kind:'shot',k:'플립러닝'},
     {t:'성균관대학교 학습관리시스템 · OCW · 모바일 LMS 유지보수',m:'대학 · LMS · 2017~2019',c:'univ sw',img:'img/logo-skku.webp',kind:'logo',alt:'성균관대학교'},
-    {t:'한국기술교육대학교 STEP 2.0 교육플랫폼 개발',m:'대학 · 교육 플랫폼 · 2022~2023',c:'univ sw',lb:'STEP 2.0'},
+    {t:'한국기술교육대학교 STEP 2.0 교육플랫폼 개발',m:'대학 · 교육 플랫폼 · 2022~2023',c:'univ sw',lb:'STEP 2.0',og:'한국기술교육대학교'},
     {t:'경인여대 콘텐츠관리시스템 개발',m:'대학 · CMS · 2021',c:'univ sw',img:'img/logo-kiwu.webp',kind:'logo',alt:'경인여자대학교',k:'경인여자대학교'},
     {t:'포스코케미칼 CMS 구축',m:'기업 · CMS · 2020',c:'corp sw',img:'img/logo-posco-chemical.webp',kind:'logo',alt:'포스코케미칼'},
-    {t:'문화예술교육진흥원 교육나눔 플랫폼 개발',m:'공공 · 교육 플랫폼 · 2023~2024',c:'public sw',lb:'교육나눔'},
+    {t:'문화예술교육진흥원 교육나눔 플랫폼 개발',m:'공공 · 교육 플랫폼 · 2023~2024',c:'public sw',lb:'교육나눔',og:'문화예술교육진흥원'},
     {t:'요코가와 전기 CMS 구축',m:'기업 · CMS · 2020',c:'corp sw',img:'img/logo-yokogawa.webp',kind:'logo',alt:'요코가와'},
     {t:'강의녹화시스템 납품 (OnCast-H2/H4 50대)',m:'장비 납품 · 2017',c:'hw',img:'img/oncast-h.webp',kind:'logo dev',alt:'OnCast-H 녹화 장비',k:'녹화 장비'}
   ];
@@ -1293,7 +1295,7 @@ footer::after{content:"";position:absolute;right:-60px;top:40px;width:420px;heig
   var ph=function(src,alt){return '<img class="ph" src="'+src+'" alt="'+(alt||'')+'" loading="lazy">'};
   function workHTML(w){
     return '<a href="#consulting" class="work" data-rv data-c="'+w.c+'" data-k="'+w.t+' '+w.m+' '+(w.k||'')+'">'+
-      '<div class="thumb '+(w.img?w.kind:'t-dark')+'"><span class="art'+(w.img?'':' txt')+'">'+(w.img?ph(w.img,w.alt||w.t):w.lb)+'</span><span class="ov">VIEW +</span></div>'+
+      '<div class="thumb '+(w.img?w.kind:'t-white')+'"><span class="art'+(w.img?'':' txt')+'">'+(w.img?ph(w.img,w.alt||w.t):'<small>'+w.og+'</small><b>'+w.lb+'</b><i></i>')+'</span><span class="ov">VIEW +</span></div>'+
       '<h3>'+w.t+'</h3><p class="meta">'+w.m+'</p></a>';
   }
   (function(){var c=$$('#page-about .clients img').map(function(i){return '<img src="'+i.getAttribute('src')+'" alt="'+i.alt+'" loading="lazy">'}).join('');$('#homeLogos').innerHTML=c+c.replace(/alt="[^"]*"/g,'alt="" aria-hidden="true" class="dup"')})();
