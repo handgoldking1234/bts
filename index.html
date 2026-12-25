@@ -1297,6 +1297,13 @@ footer::after{content:"";position:absolute;right:-60px;top:40px;width:420px;heig
       '<h3>'+w.t+'</h3><p class="meta">'+w.m+'</p></a>';
   }
   (function(){var c=$$('#page-about .clients img').map(function(i){return '<img src="'+i.getAttribute('src')+'" alt="'+i.alt+'" loading="lazy">'}).join('');$('#homeLogos').innerHTML=c+c.replace(/alt="[^"]*"/g,'alt="" aria-hidden="true" class="dup"')})();
+  /* 로고 크기 맞춤: 가로세로 비율이 달라도 보이는 면적이 비슷하도록 */
+  var LOGO_SEL='.thumb.logo:not(.dev) .ph,.clients img,.h-logos img';
+  function fitLogo(i){var ar=i.naturalWidth/i.naturalHeight;if(!ar)return;
+    if(i.closest('.h-logos')){i.style.height=Math.max(22,Math.min(46,62/Math.sqrt(ar))).toFixed(0)+'px';return}
+    var c=i.closest('.clients')?31:25;
+    i.style.width=Math.min(i.closest('.clients')?78:62,c*Math.sqrt(ar)).toFixed(1)+'%';i.style.height='auto';i.style.maxWidth='none';i.style.maxHeight='none'}
+  document.addEventListener('load',function(e){var t=e.target;if(t&&t.matches&&t.matches(LOGO_SEL))fitLogo(t)},true);
   $('#homeWorks').innerHTML=works.slice(0,3).map(workHTML).join('');
   $('#refWorks').innerHTML=works.map(workHTML).join('');
   $('#homeStory').innerHTML=stories.slice(0,3).map(function(s,i){
